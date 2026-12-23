@@ -1,0 +1,27 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+
+# Databases & local state
+*.db
+*.sqlite3
+*.db-journal
+logs/
+data/raw/
+.pytest_cache/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Output exports & local artifacts
+*.pbix
